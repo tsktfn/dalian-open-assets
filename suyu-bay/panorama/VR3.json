@@ -1,0 +1,18 @@
+{
+ "width": 8192,
+ "height": 4096,
+ "bytes": 15981487,
+ "seam_gradient": 5.11,
+ "adjacent_gradient": 5.276,
+ "heading": 12.7218,
+ "key": "VR3",
+ "name": "北门上空",
+ "frame": 1237,
+ "tilt": 11.0,
+ "hfov": 92.0,
+ "xyz": [
+  -6.271,
+  43.291,
+  7.51
+ ]
+}

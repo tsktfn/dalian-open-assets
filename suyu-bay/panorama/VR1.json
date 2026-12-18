@@ -1,0 +1,18 @@
+{
+ "width": 8192,
+ "height": 4096,
+ "bytes": 8411883,
+ "seam_gradient": 3.322,
+ "adjacent_gradient": 2.515,
+ "heading": 252.967,
+ "key": "VR1",
+ "name": "双螺旋跑道",
+ "frame": 560,
+ "tilt": 0.0,
+ "hfov": 93.0,
+ "xyz": [
+  23.44,
+  -130.42,
+  36.37
+ ]
+}

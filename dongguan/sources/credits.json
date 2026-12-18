@@ -1,0 +1,875 @@
+{
+  "licenses": {
+    "VCSL": "https://github.com/sgossner/VCSL/blob/master/LICENSE",
+    "VSCO": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE",
+    "BigSoundBank": "https://bigsoundbank.com/licenses.html"
+  },
+  "samples": [
+    {
+      "name": "harp_A4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_A4_mf1.wav",
+      "git_sha": "acbece38a84e886cb5516e0f29d6ff5d38900fe1",
+      "size": 2143618,
+      "instrument": "harp",
+      "note": "A4",
+      "license": "CC0",
+      "sha256": "3665f3975cad4a33f46784aa4f896f4b4319ba2b7831e892d975bc38c9f09f23"
+    },
+    {
+      "name": "harp_B3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_B3_mf1.wav",
+      "git_sha": "8d06cd55bc871d19f25a2bb1b56c7a567aabbc6b",
+      "size": 1981130,
+      "instrument": "harp",
+      "note": "B3",
+      "license": "CC0",
+      "sha256": "f6f71be8c640822ef48a448b245585659acdfcc7ed5774e10f37be2fc02fcab4"
+    },
+    {
+      "name": "harp_C3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_C3_mf3.wav",
+      "git_sha": "2e2b9b2eeab0619e912418ecf9cfbd34623157d4",
+      "size": 1886028,
+      "instrument": "harp",
+      "note": "C3",
+      "license": "CC0",
+      "sha256": "18e6222e8fc11a8106e8d7a875d208835eb5b45598f010b21c786b1482e09869"
+    },
+    {
+      "name": "harp_C5.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_C5_mf1.wav",
+      "git_sha": "748b4b1366616972c2a22e81fc48a86178801c45",
+      "size": 1237142,
+      "instrument": "harp",
+      "note": "C5",
+      "license": "CC0",
+      "sha256": "7c8b862f6fd3f1442ed87537af976d84bda8c05a5b4900e8907d570b5202a517"
+    },
+    {
+      "name": "harp_D4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_D4_mf1.wav",
+      "git_sha": "342eec5072e2c0a7fb7cb03b6f5b46d84ed6ac69",
+      "size": 1921690,
+      "instrument": "harp",
+      "note": "D4",
+      "license": "CC0",
+      "sha256": "ebfde8aab4411019e37e3426f4dd88d6a52a38c2d0261d7f10ec63d8ff584dc7"
+    },
+    {
+      "name": "harp_E3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_E3_mf1.wav",
+      "git_sha": "5c6c7410ae0ff7800214931f9db9a7f52db5987e",
+      "size": 2461138,
+      "instrument": "harp",
+      "note": "E3",
+      "license": "CC0",
+      "sha256": "aafa9d41ec0f77da8f2891055af8b3f9557e0ba1f1df93d53ae6e1fda07afae5"
+    },
+    {
+      "name": "harp_E5.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_E5_mf1.wav",
+      "git_sha": "20675907d698db011d0c8bc72cf9af4e7a1ac971",
+      "size": 1171586,
+      "instrument": "harp",
+      "note": "E5",
+      "license": "CC0",
+      "sha256": "95dd9ddb0bd15bee7687906e00f25aafcaa43020cc9501f0e8b6cabf0e9a53ec"
+    },
+    {
+      "name": "harp_F4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_F4_mf1.wav",
+      "git_sha": "a1966639b165b623ac533270d616814cbc5389ef",
+      "size": 1913498,
+      "instrument": "harp",
+      "note": "F4",
+      "license": "CC0",
+      "sha256": "db27ebbb37334c10e06f2ae63f4d9ff555e4d11704fcc6f0bcf503863867e577"
+    },
+    {
+      "name": "harp_G3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_G3_mf1.wav",
+      "git_sha": "a2f7fcc2bce81d039d9c0c529a94159f589f36e1",
+      "size": 1806874,
+      "instrument": "harp",
+      "note": "G3",
+      "license": "CC0",
+      "sha256": "62600eb1b37bc2829ca65351f7ca7e506c9ae472abd5bea0765a8b8fa7df2772"
+    },
+    {
+      "name": "harp_G5.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_G5_mf1.wav",
+      "git_sha": "8e3593345c95368ae9d74591c1046d21de6a8e60",
+      "size": 1049778,
+      "instrument": "harp",
+      "note": "G5",
+      "license": "CC0",
+      "sha256": "f2004dfc617997fbabc6f849add2af06f4f859361c44a8fca0f993dc7f999540"
+    },
+    {
+      "name": "piano_As2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_A%232_vl2_rr1.wav",
+      "git_sha": "c714ff9d1936bb2ae5e8d93ca9c93e1fe2a700f3",
+      "size": 6974362,
+      "instrument": "piano",
+      "note": "A#2",
+      "license": "CC0",
+      "sha256": "557dfde33238e4c545f18b49aede282cd8f99459391d0084be8c1c3ec4e8e505"
+    },
+    {
+      "name": "piano_As3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_A%233_vl2_rr1.wav",
+      "git_sha": "a4f82c9a8f09e555c00cfc7eb173ac233f09861c",
+      "size": 6364090,
+      "instrument": "piano",
+      "note": "A#3",
+      "license": "CC0",
+      "sha256": "fd825809d7b14e39ecd9c52804947ac79b2ecc7f6098048f8320a417d128bd1b"
+    },
+    {
+      "name": "piano_As4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_A%234_vl2_rr1.wav",
+      "git_sha": "0966491e828da8222f8ee06cb6374f338c3b7ae4",
+      "size": 5635126,
+      "instrument": "piano",
+      "note": "A#4",
+      "license": "CC0",
+      "sha256": "90cd801d71632c66de69da4b7483e292264c734e0af24be9c48bcfb2b97b7ad8"
+    },
+    {
+      "name": "piano_C3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_C3_vl2_rr1.wav",
+      "git_sha": "fb0d194ba7f5a101305bbaf96dd01b1e07a67a30",
+      "size": 8701120,
+      "instrument": "piano",
+      "note": "C3",
+      "license": "CC0",
+      "sha256": "8659d6dfde71a5644ba52b648fa4df12cb6aad62905df1d057ed74075e2cf3fc"
+    },
+    {
+      "name": "piano_C4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_C4_vl2_rr1.wav",
+      "git_sha": "b9398746124d1a95e73ad1b6711e93657be2e884",
+      "size": 5857738,
+      "instrument": "piano",
+      "note": "C4",
+      "license": "CC0",
+      "sha256": "63a1eabb40bc288d310e68b399ffcd3558c41e628fe45733c120248efdff1e9d"
+    },
+    {
+      "name": "piano_C5.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_C5_vl2_rr1.wav",
+      "git_sha": "cdd08c6535233e6cc6937c79a15fae6d7a6cd88f",
+      "size": 6255076,
+      "instrument": "piano",
+      "note": "C5",
+      "license": "CC0",
+      "sha256": "f53297008efdec0753c8eedd90a8f97d5d4363ffd897ce06b0dd48de009d1dae"
+    },
+    {
+      "name": "piano_D3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_D3_vl2_rr1.wav",
+      "git_sha": "e66755168d912c95574e343f14cf81db4f4bc554",
+      "size": 8354440,
+      "instrument": "piano",
+      "note": "D3",
+      "license": "CC0",
+      "sha256": "75182e2390f558d0e5150237c741e17d1bdffff3f0c596e948d9b3a360c13231"
+    },
+    {
+      "name": "piano_D4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_D4_vl2_rr1.wav",
+      "git_sha": "bbc04bc0b941685b290563863c2d779e8bd70819",
+      "size": 7669036,
+      "instrument": "piano",
+      "note": "D4",
+      "license": "CC0",
+      "sha256": "645cd3f6f657659b8fb6fa78aff8bbb3e5003d82cdb02687078a861dd48fb913"
+    },
+    {
+      "name": "piano_D5.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_D5_vl2_rr1.wav",
+      "git_sha": "8616fad753e063468bd989313393e3a1044e24c6",
+      "size": 5639908,
+      "instrument": "piano",
+      "note": "D5",
+      "license": "CC0",
+      "sha256": "814072dc61808e5bab55c5973a9050df49fc11c770a7ac8cfdc801c674ae44aa"
+    },
+    {
+      "name": "piano_E2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_E2_vl2_rr1.wav",
+      "git_sha": "b749362d9f6326939319c9c69c4b071fabb16dae",
+      "size": 7942474,
+      "instrument": "piano",
+      "note": "E2",
+      "license": "CC0",
+      "sha256": "12553b088d5322638bec391c3a118add253faadc32f24cf88c5689f5b90bc687"
+    },
+    {
+      "name": "piano_E3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_E3_vl2_rr1.wav",
+      "git_sha": "4d841e470e88fdd1a8b274d95165691d5eca9e59",
+      "size": 7061026,
+      "instrument": "piano",
+      "note": "E3",
+      "license": "CC0",
+      "sha256": "52e28ebe55cdcf9202c3f753a60862cc59a4d417c03a55500f36812b1fd90d7c"
+    },
+    {
+      "name": "piano_E4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_E4_vl2_rr1.wav",
+      "git_sha": "b1b8b3b822204409eb993a5e70b1c2722e985046",
+      "size": 6195784,
+      "instrument": "piano",
+      "note": "E4",
+      "license": "CC0",
+      "sha256": "5f67a30325b3dc46123abc024616f4bc7f3e9b78e2a12112b2ca19f7c7dfa7e3"
+    },
+    {
+      "name": "piano_Fs3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_F%233_vl2_rr1.wav",
+      "git_sha": "00e0708f9a996387415e1863fdb2af3a2c3afcfa",
+      "size": 7220560,
+      "instrument": "piano",
+      "note": "F#3",
+      "license": "CC0",
+      "sha256": "95a7f90813206645c7fa4a2b39703f1a74d7fd4d4db2992b8fd222da0fbb360d"
+    },
+    {
+      "name": "piano_Fs4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_F%234_vl2_rr1.wav",
+      "git_sha": "8a0bc37b05eb6a3cef19abd6257e9455aff7d660",
+      "size": 6823336,
+      "instrument": "piano",
+      "note": "F#4",
+      "license": "CC0",
+      "sha256": "0e55a62e4f21c9cf765785d598e6df4dd696f7703721bf916e7d23bb59b058c1"
+    },
+    {
+      "name": "piano_Gs2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_G%232_vl2_rr1.wav",
+      "git_sha": "6e51c8a12eb3b4577459debf319866e79aa717ff",
+      "size": 7271464,
+      "instrument": "piano",
+      "note": "G#2",
+      "license": "CC0",
+      "sha256": "0358484d55a9ce5c1b60345f6a1f26686f047635954b2e038486cbf1036c3aec"
+    },
+    {
+      "name": "piano_Gs3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_G%233_vl2_rr1.wav",
+      "git_sha": "a58cfaa307cdbbe30bd8c7b28257a2119910890e",
+      "size": 6383020,
+      "instrument": "piano",
+      "note": "G#3",
+      "license": "CC0",
+      "sha256": "e9f010da4ce3333e6f9ce05ee1d7b8498a5b321fcef684c196b3ec97f9b81415"
+    },
+    {
+      "name": "piano_Gs5.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_G%235_vl2_rr1.wav",
+      "git_sha": "7e26d6da8f775ed5405828aa3d43d6301915de4d",
+      "size": 5145286,
+      "instrument": "piano",
+      "note": "G#5",
+      "license": "CC0",
+      "sha256": "586dbc660203723e95ac64e19606421fa676a37a4efddf835826973e584dce7a"
+    },
+    {
+      "name": "vibes_A4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_A4_v1_rr1_Main.wav",
+      "git_sha": "0e113727968fe8c907e483ef619abadb8060431f",
+      "size": 1465148,
+      "instrument": "vibes",
+      "note": "A4",
+      "license": "CC0",
+      "sha256": "48e942290a982768d7a0038e28a76a99cb666673518b29ebdc55de5e1491025f"
+    },
+    {
+      "name": "vibes_B3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_B3_v1_rr1_Main.wav",
+      "git_sha": "bacab8cdb0f85f9f4f28a1654ded6811318bb9f8",
+      "size": 1850652,
+      "instrument": "vibes",
+      "note": "B3",
+      "license": "CC0",
+      "sha256": "7edfbd70f93781d2cbb17c2fc8befe474de9987c6353db2358af4e13a0269345"
+    },
+    {
+      "name": "vibes_D4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_D4_v1_rr1_Main.wav",
+      "git_sha": "df2e9089d97a1f002655b75e9dcf9656fffb5950",
+      "size": 1973784,
+      "instrument": "vibes",
+      "note": "D4",
+      "license": "CC0",
+      "sha256": "daedf613863d4de0a383d66b2db6ab9ffd8dc492d16ff7d735cf3b3107046a26"
+    },
+    {
+      "name": "horn_A2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_A2_v1_1.wav",
+      "git_sha": "d358aadfb3bb1e0f28ab742d96f5418dc750057b",
+      "size": 2672192,
+      "instrument": "horn",
+      "note": "A2",
+      "license": "CC0",
+      "sha256": "897ffa7cfdf4e0413e4c80e7fa935f28e0a0971691e112f1516c6102da61809f"
+    },
+    {
+      "name": "horn_C3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_C3_v1_1.wav",
+      "git_sha": "e53d2d03f0902c9f3a6add7c6bf51122bcc7d573",
+      "size": 2519448,
+      "instrument": "horn",
+      "note": "C3",
+      "license": "CC0",
+      "sha256": "d96bc1821e46352e620fc0e3eaa9bbc415824e0f84f19aac6373c54c6aaa34da"
+    },
+    {
+      "name": "horn_D2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_D2_v1_1.wav",
+      "git_sha": "e63cadc76d2b3e56ee26ad558e52fd633cc8c4b1",
+      "size": 2500360,
+      "instrument": "horn",
+      "note": "D2",
+      "license": "CC0",
+      "sha256": "c8a320cff7c6d19f7089c374e3041b1cbbc73718ba9de37149a82a1117866015"
+    },
+    {
+      "name": "horn_F2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_F2_v1_1.wav",
+      "git_sha": "90c68f7833a7aa2325dea7159aad8af4c9b13a76",
+      "size": 2163124,
+      "instrument": "horn",
+      "note": "F2",
+      "license": "CC0",
+      "sha256": "d3dcfb6c90cb76954887eb56a85041d5e758bad21234ec0ed11e476d6f05352b"
+    },
+    {
+      "name": "plucks_A2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_A2_v1_RR1.wav",
+      "git_sha": "3e1fec71b531697030215d70a51889260324a225",
+      "size": 763418,
+      "instrument": "plucks",
+      "note": "A2",
+      "license": "CC0",
+      "sha256": "3ef328e9c07e58797bb65831edef89b1fc946013a736826b6e380776c91b1f83"
+    },
+    {
+      "name": "plucks_B1.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_B1_v1_RR1.wav",
+      "git_sha": "a77d940699042d211e6e329d2331d95ca76842c8",
+      "size": 890366,
+      "instrument": "plucks",
+      "note": "B1",
+      "license": "CC0",
+      "sha256": "33bbfc9664e8536e8931fba5c53ab4e06abeb6f75fc3b6186bcdb159d6000604"
+    },
+    {
+      "name": "plucks_C3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_C3_v1_RR1.wav",
+      "git_sha": "0e8a8a7eadd8ea2b5f009f70fd4b1c2e325ec137",
+      "size": 704396,
+      "instrument": "plucks",
+      "note": "C3",
+      "license": "CC0",
+      "sha256": "63353870ad00cebe9882b96abcceae12480d37b78b62ded6228fb638871e8a81"
+    },
+    {
+      "name": "plucks_D2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_D2_v1_RR1.wav",
+      "git_sha": "602ef076ef3e60774a7a9d99450fbceaa7f4d24b",
+      "size": 723014,
+      "instrument": "plucks",
+      "note": "D2",
+      "license": "CC0",
+      "sha256": "434925e6b7d154cfa7c17e89ccc8e4a126e01a970cabee22fe09a9fb0e462bb6"
+    },
+    {
+      "name": "plucks_E1.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_E1_v1_RR1.wav",
+      "git_sha": "9678586affff8ef2973ef9da03259ba0132d1b67",
+      "size": 842720,
+      "instrument": "plucks",
+      "note": "E1",
+      "license": "CC0",
+      "sha256": "9fed783345f57619ccc7ac1eff282c4e5ec6ff30b7b935ee96da204efb6b6c59"
+    },
+    {
+      "name": "plucks_E3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_E3_v1_RR1.wav",
+      "git_sha": "e25e4b7b69df776d59a8e66ce3c3203f02ca3b59",
+      "size": 512792,
+      "instrument": "plucks",
+      "note": "E3",
+      "license": "CC0",
+      "sha256": "f0ef78c07d2468a5f762aae1bb23806e0439f5372d872b68fa8967943808f1da"
+    },
+    {
+      "name": "plucks_F2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_F2_v1_RR1.wav",
+      "git_sha": "65b06f53a4d2c449f38b30a22aeea6bf1ce814af",
+      "size": 662600,
+      "instrument": "plucks",
+      "note": "F2",
+      "license": "CC0",
+      "sha256": "ff44e135372083b7c7989fc741c2ebc97bf91f11c5ba7d3c99bcf2c967f6c4e8"
+    },
+    {
+      "name": "plucks_G1.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_G1_v1_RR1.wav",
+      "git_sha": "7a2e62d4053cf9d0260ededbe1b97b1963cdd1e0",
+      "size": 852008,
+      "instrument": "plucks",
+      "note": "G1",
+      "license": "CC0",
+      "sha256": "4bfeddd80e7dd07d71f627d16b7458231c6b14118b8b8b3fe039ba8b73d88236"
+    },
+    {
+      "name": "cello_B1.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_B1_v1_1.wav",
+      "git_sha": "d6a4a2d1a688c6ccb4e1e1a56b878c9c93df468b",
+      "size": 2372492,
+      "instrument": "cello",
+      "note": "B1",
+      "license": "CC0",
+      "sha256": "4f95c087c4b8d87ee591e9d39c3c9caf085c6f1b9125eac3ca9e4e637da628ee"
+    },
+    {
+      "name": "cello_D2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_D2_v1_1.wav",
+      "git_sha": "8076f809d4f6a8057f3835e12d22751a25e39252",
+      "size": 2550956,
+      "instrument": "cello",
+      "note": "D2",
+      "license": "CC0",
+      "sha256": "e8640dec9febc6e39fcf06b19d2c95a85d5ff8c38f13c9879e69f551eaf38ab8"
+    },
+    {
+      "name": "cello_E1.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_E1_v1_1.wav",
+      "git_sha": "fcd27d29a8c0d520539cef6aad659bf9006ae730",
+      "size": 2468348,
+      "instrument": "cello",
+      "note": "E1",
+      "license": "CC0",
+      "sha256": "de31a61b02d4e1d5a79b8bc432b0f35fe2e434290ad34402cc0f2dd7dc278cde"
+    },
+    {
+      "name": "cello_G1.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_G1_v1_1.wav",
+      "git_sha": "42a2731d11a4749c3026f0618e21a8c9370c2024",
+      "size": 2161700,
+      "instrument": "cello",
+      "note": "G1",
+      "license": "CC0",
+      "sha256": "9e5d24e8e28d6c7f650f9bb2b33d43c13e341a8bd33124c64e23881378b181ba"
+    },
+    {
+      "name": "double_As0.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v1_rr1.wav",
+      "git_sha": "6b42c2b752ac8aa098fa512b1c068229036f9d55",
+      "size": 344328,
+      "instrument": "double",
+      "note": "A#0",
+      "license": "CC0",
+      "sha256": "c172382a1c8db63d1893e909da3c0f7f96a60371dce0cfe712e64fd622066fbe"
+    },
+    {
+      "name": "double_A1.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr1.wav",
+      "git_sha": "311a5027a127715530f1e723a21f7927d280d493",
+      "size": 623260,
+      "instrument": "double",
+      "note": "A1",
+      "license": "CC0",
+      "sha256": "c88e632ac4f716d4e85112d6ea5bbe2d27d67019296787c25d27178a9e5f18ac"
+    },
+    {
+      "name": "double_C1.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr1.wav",
+      "git_sha": "46a4f947083669e7281be98b16c89b434529ea9e",
+      "size": 270720,
+      "instrument": "double",
+      "note": "C1",
+      "license": "CC0",
+      "sha256": "5591160a867b21ba193d601390c9e1f35ec8d5deb0de686a410d25a98a103b06"
+    },
+    {
+      "name": "double_D1.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr1.wav",
+      "git_sha": "623693ad1479a3e1da230fe62b8d012406412d86",
+      "size": 856252,
+      "instrument": "double",
+      "note": "D1",
+      "license": "CC0",
+      "sha256": "c4db29ae6949cb6c0d24201bb444c1d5b3806505bae47785cb199f5f0f4f02d2"
+    },
+    {
+      "name": "double_E1.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr1.wav",
+      "git_sha": "da8962289a777507e94094c6dde7131916ca1b64",
+      "size": 294356,
+      "instrument": "double",
+      "note": "E1",
+      "license": "CC0",
+      "sha256": "818fd3e7cc5200774333fc5dbb37e021ed0f155918cafe129acc0e90d37f9d49"
+    },
+    {
+      "name": "double_Fs1.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_F%231_v1_rr1.wav",
+      "git_sha": "757d0487bc7ad3461aac13cdce1999fabb3952b3",
+      "size": 868632,
+      "instrument": "double",
+      "note": "F#1",
+      "license": "CC0",
+      "sha256": "6f91a2747ce3cea061c670f7bf5dc8611eef1c3af8d6e2dca75b6dac5a65bfc6"
+    },
+    {
+      "name": "viola_A3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_A3_v1_1.wav",
+      "git_sha": "a57d0e5e328257ef14a3dd09b1debea045671527",
+      "size": 2491352,
+      "instrument": "viola",
+      "note": "A3",
+      "license": "CC0",
+      "sha256": "7cea6482a8f67536e3108f01b688d54d198e5820ffcd0ac5a49652d38f6ec065"
+    },
+    {
+      "name": "viola_B2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_B2_v1_1.wav",
+      "git_sha": "86e2428bca77c49d795e5e3d5be7dd9b022fce65",
+      "size": 2861510,
+      "instrument": "viola",
+      "note": "B2",
+      "license": "CC0",
+      "sha256": "ad96d747c5125adec8f069c49091ee3ba937efd4a5b909d3c4938f17e3c8513d"
+    },
+    {
+      "name": "viola_D3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_D3_v1_1.wav",
+      "git_sha": "9a3a65b93d871964a666d6a86deec4d29425d828",
+      "size": 2789648,
+      "instrument": "viola",
+      "note": "D3",
+      "license": "CC0",
+      "sha256": "61ab4cfc0ea90c683433a7c50b3bb4fa86a81c9d4854589562707d54ed028349"
+    },
+    {
+      "name": "viola_E2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_E2_v1_1.wav",
+      "git_sha": "6401156b3518b6f39e95fdaefc74cc814d6aceb2",
+      "size": 2520044,
+      "instrument": "viola",
+      "note": "E2",
+      "license": "CC0",
+      "sha256": "5c4c636583ce43b694583e8cbf7a14d1f3efcb0e871fe7dedff8a6b354c432bf"
+    },
+    {
+      "name": "viola_F3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_F3_v1_1.wav",
+      "git_sha": "f9e0fa27802046cf9ed1e6b5625b6a815b3c09e8",
+      "size": 2487818,
+      "instrument": "viola",
+      "note": "F3",
+      "license": "CC0",
+      "sha256": "7a37f00ecb58fcaa5c32427a5ffb30950787b40c247409a8e18cfe0880955fd8"
+    },
+    {
+      "name": "viola_G2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_G2_v1_1.wav",
+      "git_sha": "7c6dbafbe1f5de539b5861515f1bf39987e354cb",
+      "size": 2001644,
+      "instrument": "viola",
+      "note": "G2",
+      "license": "CC0",
+      "sha256": "557c2e033951015c30765bf18266bce0dd0412e3ca646dd1a225c32422c60662"
+    },
+    {
+      "name": "violin_A3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v1.wav",
+      "git_sha": "ec84b89a4b93ecdc7e23d0c023b897b6f151bca7",
+      "size": 1890316,
+      "instrument": "violin",
+      "note": "A3",
+      "license": "CC0",
+      "sha256": "72817a53dfd2eb61eca94658c14e1cab6017629ca2f27bab8e394c6675bfaad7"
+    },
+    {
+      "name": "violin_C4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v1.wav",
+      "git_sha": "6d81fcafba04ca992a8b85665a56e60337929ce0",
+      "size": 2063320,
+      "instrument": "violin",
+      "note": "C4",
+      "license": "CC0",
+      "sha256": "c07edd5b2119fa1da2207aba996961b50dd616f69bbcf2300ab271bc6c16239f"
+    },
+    {
+      "name": "violin_D3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_D3_v1.wav",
+      "git_sha": "e47f9a53d487475fb049039ca7846e11c1ff830a",
+      "size": 2061808,
+      "instrument": "violin",
+      "note": "D3",
+      "license": "CC0",
+      "sha256": "583e660bc5daa4e094aef5fc014fbb92751040be8741ed7a16847306a1fe0a99"
+    },
+    {
+      "name": "violin_E4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_E4_v1.wav",
+      "git_sha": "838b43d3c9e763898817869d411ab26463b7464f",
+      "size": 2315540,
+      "instrument": "violin",
+      "note": "E4",
+      "license": "CC0",
+      "sha256": "787fb4bcfb47d5c88ee1573c8db15f32d345386301be4a8eea6a825847413ae2"
+    },
+    {
+      "name": "violin_Fs3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_F%233_v1.wav",
+      "git_sha": "996ca7e6b1d9541d2f2fd7f53ba88294693893e7",
+      "size": 1585612,
+      "instrument": "violin",
+      "note": "F#3",
+      "license": "CC0",
+      "sha256": "8dc13d197373f0d1fe1b0744de57796800bde372906d3667398c55d473a383ea"
+    },
+    {
+      "name": "clar_As2.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_A%232_v2_rr1_sum.wav",
+      "git_sha": "4ab307dd0c82ce0900eb7439bdb8d0a1008d4034",
+      "size": 1909388,
+      "instrument": "clar",
+      "note": "A#2",
+      "license": "CC0",
+      "sha256": "82be872b7915c833e06910846e3398b55591f69bfe6474c39dd4051742db2700"
+    },
+    {
+      "name": "clar_As3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_A%233_v2_rr1_sum.wav",
+      "git_sha": "c80415402c31b050eb51796e17fba541a24a57a0",
+      "size": 1791140,
+      "instrument": "clar",
+      "note": "A#3",
+      "license": "CC0",
+      "sha256": "779e2cad84f6f5103272f17cb4637a94d8e9c533a5811233595960cad61b391f"
+    },
+    {
+      "name": "clar_D3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v2_rr1_sum.wav",
+      "git_sha": "dfffae60b3793d9687b2cb2c9b3850f593c723c6",
+      "size": 1876188,
+      "instrument": "clar",
+      "note": "D3",
+      "license": "CC0",
+      "sha256": "30e686ffc58caa48bbfae309a06f1c27c75b192fb653729ffdf8586cbd9b8405"
+    },
+    {
+      "name": "clar_D4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v2_rr1_sum.wav",
+      "git_sha": "9efaf747591d3c39b7b6e87a077963a1ac71ae45",
+      "size": 2047596,
+      "instrument": "clar",
+      "note": "D4",
+      "license": "CC0",
+      "sha256": "4bdc53f3ef917cc9146e10cec5eb33744524e8b510c4a39c080dc5c774b3c956"
+    },
+    {
+      "name": "clar_F3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v2_rr1_sum.wav",
+      "git_sha": "1a445b0610a060c571574916d140344fc60922b2",
+      "size": 2069572,
+      "instrument": "clar",
+      "note": "F3",
+      "license": "CC0",
+      "sha256": "3c9a237651cd049cacdf4052ef85ff406da1d9e5d4f59439c20f45a7578ff431"
+    },
+    {
+      "name": "flute_A3.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav",
+      "git_sha": "1e8972d4e28dbf8b48e348b93c7862f29b0edfab",
+      "size": 2117124,
+      "instrument": "flute",
+      "note": "A3",
+      "license": "CC0",
+      "sha256": "4ea04a7a2ba152752e1b475798619a62f2546f54972caa6ddcd88f29a2046c81"
+    },
+    {
+      "name": "flute_A4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+      "git_sha": "1202232193c565a79618a1696913714e9fe1ad20",
+      "size": 1942296,
+      "instrument": "flute",
+      "note": "A4",
+      "license": "CC0",
+      "sha256": "cf3c1c30943b8b8ef8b5b9ced89430c014987a037204098d002f86e424391ba9"
+    },
+    {
+      "name": "flute_C4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav",
+      "git_sha": "7be22f8b86e5dc405a10f51dd71d44712d23c9aa",
+      "size": 2009832,
+      "instrument": "flute",
+      "note": "C4",
+      "license": "CC0",
+      "sha256": "e88a0ff35e6b8c29fd88bc778a4c817d955b2c3a2934def97a7d093b72e2ae97"
+    },
+    {
+      "name": "flute_E4.wav",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav",
+      "git_sha": "19c052eab97d1e823fd7d8344c05d94dc7dd4733",
+      "size": 2144718,
+      "instrument": "flute",
+      "note": "E4",
+      "license": "CC0",
+      "sha256": "83d4eed0c54ebfe25fe9dfb0475fb90a88a43d11777bc2afac879b8b695e494c"
+    }
+  ],
+  "foley": [
+    {
+      "file": "tram.wav",
+      "page": "https://bigsoundbank.com/passing-tram-s0278.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/0278.wav",
+      "sha256": "45c091757ecc09df32d5c5f74c95676522723bb57bba13da60d48d7d879ee8f3",
+      "license": "CC0",
+      "author": "DenisChardonnet"
+    },
+    {
+      "file": "tram2.wav",
+      "page": "https://bigsoundbank.com/tram-passing-2-s3372.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/3372.wav",
+      "sha256": "9e08ace7dd4b53b9c9a4a70ff726994bfe997132a7a96d102d3d6e7083b6e0a9",
+      "license": "CC0",
+      "author": "Joseph SARDIN & Axeline T."
+    },
+    {
+      "file": "interior.wav",
+      "page": "https://bigsoundbank.com/tram-interior-1-s3525.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/3525.wav",
+      "sha256": "e2b8d78c79833c2167b0dad56ebba3f69b0f79d5a9e4e476eeb2f034a3e35aeb",
+      "license": "CC0",
+      "author": "Joseph SARDIN & Axeline T."
+    },
+    {
+      "file": "gulls.wav",
+      "page": "https://bigsoundbank.com/gulls-on-the-harbor-s2573.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/2573.wav",
+      "sha256": "dc751c83958bc2001b55a0845b62bdd6f27ccb953f09a38dac3edf8f4e5a216a",
+      "license": "CC0",
+      "author": "Joseph SARDIN"
+    },
+    {
+      "file": "camera.wav",
+      "page": "https://bigsoundbank.com/old-camera-trigger-s3022.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/3022.wav",
+      "sha256": "b79d1886d81b09ec3e37f2bd51edc6b555a9cc3d0f6c9ac8a9bdad8f7164c805",
+      "license": "CC0",
+      "author": "Cyanid Films"
+    },
+    {
+      "file": "page.wav",
+      "page": "https://bigsoundbank.com/turned-page-s0164.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/0164.wav",
+      "sha256": "bb3e704ba55c9b023b67df80013c498875cd55db61a0e16fd43f9fe259cca3ad",
+      "license": "CC0",
+      "author": "DavidGreck"
+    },
+    {
+      "file": "sheet.wav",
+      "page": "https://bigsoundbank.com/pages-that-turn-5-s2212.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/2212.wav",
+      "sha256": "24defd28f3166c0188708dfab4fcb0df01e8ef9e0c69ed02fed73b389223b049",
+      "license": "CC0",
+      "author": "Joseph SARDIN"
+    },
+    {
+      "file": "shower.wav",
+      "page": "https://bigsoundbank.com/rain-on-puddle-s1290.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/1290.wav",
+      "sha256": "412c59465f8b2c1e0d6f5d44b5a38d3b916347d2de2f38f4c2c360cf6788c06c",
+      "license": "CC0",
+      "author": "Joseph SARDIN"
+    },
+    {
+      "file": "steps.wav",
+      "page": "https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/0514.wav",
+      "sha256": "e424c7d07c7197f0d9aa5e3570de72d2572c1930984a92254013fa5e8fa76397",
+      "license": "CC0",
+      "author": "Joseph SARDIN"
+    },
+    {
+      "file": "water.wav",
+      "page": "https://bigsoundbank.com/drops-of-water-1-s1384.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/1384.wav",
+      "sha256": "9b5da355e01be095a63ba1639bd3d08e2b8b973a8a88f249a721880ec96efef1",
+      "license": "CC0",
+      "author": "Joseph SARDIN"
+    },
+    {
+      "file": "drip.wav",
+      "page": "https://bigsoundbank.com/drops-of-water-4-s1387.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/1387.wav",
+      "sha256": "a1c08c5237b2da19f9a7610b254c1e3cc7ab77e4b4c1e467a3b99f0aa6ec1eea",
+      "license": "CC0",
+      "author": "Joseph SARDIN"
+    },
+    {
+      "file": "wet.wav",
+      "page": "https://bigsoundbank.com/truck-passage-on-a-wet-floor-s0574.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/0574.wav",
+      "sha256": "057b229f637cf6bf6a413dab83e06202ea111287880e01bd96e710d3f650cc40",
+      "license": "CC0",
+      "author": "Joseph SARDIN"
+    },
+    {
+      "file": "city.wav",
+      "page": "https://bigsoundbank.com/little-parisian-street-s1713.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/1713.wav",
+      "sha256": "a3266acdd120a7a7d6e95a3153bee2caa1112706c7a623466e42d284d0b10fde",
+      "license": "CC0",
+      "author": "Joseph SARDIN"
+    },
+    {
+      "file": "wing.wav",
+      "page": "https://bigsoundbank.com/flight-of-a-pigeon-s0840.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/0840.wav",
+      "sha256": "c13a41146947674ea3087adc1dca5dcf2c603be9359b07ae1e17f5cd740d6277",
+      "license": "CC0",
+      "author": "Joseph SARDIN"
+    },
+    {
+      "file": "bell.wav",
+      "page": "https://bigsoundbank.com/counter-bell-s0479.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/0479.wav",
+      "sha256": "3f2a79ef0142fb161eb9e5190c5764a2dfce3f459edbe60583798522380dce0a",
+      "license": "CC0",
+      "author": "Joseph SARDIN"
+    },
+    {
+      "file": "bell2.wav",
+      "page": "https://bigsoundbank.com/bell-bike-1-s0028.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/0028.wav",
+      "sha256": "bf3ae6557f4c342dfa58dd5ab1e349916ca0829f3c9e9786f7be4920eae94061",
+      "license": "CC0",
+      "author": "Joseph SARDIN"
+    },
+    {
+      "file": "splash.wav",
+      "page": "https://bigsoundbank.com/splash-small-1-s1529.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/1529.wav",
+      "sha256": "fd7504403d6c176b598c0023cb7f6e5dcbbf6176b5ad9742fece4ef07237244f",
+      "license": "CC0",
+      "author": "Joseph SARDIN"
+    },
+    {
+      "file": "rain.wav",
+      "page": "https://bigsoundbank.com/rain-on-concrete-s1289.html",
+      "link": "https://bigsoundbank.com/UPLOAD/bwf-en/1289.wav",
+      "sha256": "e4876e37514c40728637c6caaed6068209c00f77b80557752f237bb02c7bdbef",
+      "license": "CC0",
+      "author": "Joseph SARDIN"
+    }
+  ]
+}

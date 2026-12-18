@@ -1,0 +1,18 @@
+{
+ "width": 8192,
+ "height": 4096,
+ "bytes": 17205798,
+ "seam_gradient": 8.313,
+ "adjacent_gradient": 4.965,
+ "heading": 353.1147,
+ "key": "VR2",
+ "name": "南看台上空",
+ "frame": 751,
+ "tilt": -6.0,
+ "hfov": 96.0,
+ "xyz": [
+  8.14,
+  -63.41,
+  25.913
+ ]
+}

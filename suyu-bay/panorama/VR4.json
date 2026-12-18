@@ -1,0 +1,18 @@
+{
+ "width": 8192,
+ "height": 4096,
+ "bytes": 17300689,
+ "seam_gradient": 7.052,
+ "adjacent_gradient": 6.454,
+ "heading": 355.9805,
+ "key": "VR4",
+ "name": "中圈金雨",
+ "frame": 1401,
+ "tilt": 9.0,
+ "hfov": 93.0,
+ "xyz": [
+  4.07,
+  -6.92,
+  10.247
+ ]
+}

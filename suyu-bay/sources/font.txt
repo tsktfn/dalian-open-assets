@@ -1,0 +1,2 @@
+Noto Serif CJK SC Medium  |  SIL Open Font License 1.1
+https://github.com/notofonts/noto-cjk/tree/main/Serif/OTF/SimplifiedChinese

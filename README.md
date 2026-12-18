@@ -1,7 +1,40 @@
-# 大连开放素材库 · 东关街与梭鱼湾
+# 大连开放素材库
 
-把一辆 201 路电车开进自己的片子，或者从海上给梭鱼湾换个机位。
+[东关街与 201 路电车](dongguan/README.md)　·　[梭鱼湾足球场](suyu-bay/README.md)　·　[全部下载](DOWNLOADS.md)　·　[如何署名](CREDITS.md)
 
-这里收录《雨歇，东关街》《画里的桥 · 六月一日》和《第62620人》制作中生成的三维场景、渲染图、分轨声音和镜头资料。素材来自艺术创作，实景比例和位置有取舍，不能用于测绘或导航。
+| [![雨后长江路的 201 路电车](preview/dongguan/tram.jpg)](dongguan/README.md) | [![隔海看梭鱼湾比赛夜](preview/bay/FC.jpg)](suyu-bay/README.md) |
+|:---|:---|
+| **东关街**　车厢、砖墙、照相馆与星海湾 | **梭鱼湾**　海港、看台、球网与清晨空场 |
 
-原创部分以 [CC BY 4.0](LICENSE) 共享。允许商用和改编，请署名 tsktfn，保留来源和许可链接，并说明改动。第三方资产沿用各自许可。
+这里收录了大连三部三维短片的制作素材。想在海报上放一辆 201 路电车，给球场换个机位，或剪一段雨后的街景，都可以从一件素材开始。
+
+**点击下表中的素材名就能下载**，无需安装 Git。每个 ZIP 都能单独解压。GitHub 的 “Code → Download ZIP” 只包含本页、预览和小文件。完整工程与媒体在 [Releases](https://github.com/tsktfn/dalian-open-assets/releases/tag/v1.0.0)。
+
+| 想做什么 | 东关街 | 梭鱼湾 |
+|:---|:---|:---|
+| 拿一个模型放进自己的场景 | [201 路电车 · 11.1 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/DG12-tram.zip) | [球场本体 · 34.3 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY17-arena.zip) |
+| 做海报、推文或课件 | [街景 4K 原图与海报](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/DG04-prints.zip) | [27 张晨景与 22 张夜景](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY05-morning.zip) |
+| 重新取景、改材质 | [雨后街巷](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/DG02-street.zip) / [街角到海边](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/DG03-bridge.zip) | [比赛夜六场景](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY02-stadium.zip) / [白天空场](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY03-morning.zip) |
+| 拆开看建筑结构 | [大连字墙](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/DG13-wall.zip) / [砖廊](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/DG14-arch.zip) | [1∶500 分层模型](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY01-model.zip) / [剖面图](suyu-bay/Section.svg) |
+| 剪声音、改编配乐 | [车铃、雨声、两版配乐与 MIDI](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/DG05-audio.zip) | [口哨、海湾、看台等六分轨](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY09-audio.zip) |
+| 做视频或全景展示 | [白模对照](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/DG07-study.zip) / [4K60 短片](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/DG11-uhd.zip) | [海上与进球片段](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY13-clips.zip) / [五幅 8K 环视](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY06-panoramas.zip) |
+
+**看图挑素材**　[8 个单件模型](MODELS.md)　·　[100 个相机位置](suyu-bay/CAMERAS.md)　·　[27 个晨景机位](suyu-bay/MORNING.md)　·　[35 个素材包](DOWNLOADS.md)　·　[离线选材册](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/Dalian-Catalog.html)
+
+离线选材册下载后用浏览器打开，可按关键词、地点和用途筛选。浏览预览可离线，下载素材需要联网。
+
+## 第一次用 Blender
+
+1. 先下载一个单件模型。解压后，用 Blender 5.3.1 打开其中的 .blend，按 Home 查看全部物体。
+2. 要加入自己的工程，点「文件 → 追加」，进入刚下载的 .blend，打开 Collection，选择“大连 · …”集合。
+3. 需要车轮转动、人群或摄影机动画时，请选完整场景。小键盘 0 进出相机视角。原片的字幕、颗粒和调色含后期处理，直接渲染会有差异。
+
+## 使用与署名
+
+[原创部分](NOTICE)由 **tsktfn** 以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 共享，可商用和改编。可把下面这行放到片尾、图注或项目说明中，按实际情况修改。
+
+> 《大连开放素材库 · 东关街》© 2026 tsktfn，https://github.com/tsktfn/dalian-open-assets ，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ，已重新取景、调色。
+
+所有场景均为三维创作。街巷位置、建筑比例、天气与人物动作有艺术调整。请勿据此测绘、施工、导航或推断实际赛事细节。场馆、俱乐部与品牌未为本项目背书。第三方音色、贴图与字体保留各自许可，详见[来源与使用范围](CREDITS.md)。
+
+如果你发现某个零件缺失、希望补一个街角，或想分享自己的大连素材，欢迎[参与整理](CONTRIBUTING.md)。

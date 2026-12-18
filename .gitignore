@@ -1,0 +1,10 @@
+*.blend*
+*.zip
+*.mov
+*.mp4
+*.wav
+*.exr
+.env*
+__pycache__/
+Thumbs.db
+.DS_Store

@@ -2,9 +2,38 @@
 
 [首页](README.md) · [按图选模型](MODELS.md) · [梭鱼湾 100 个机位](suyu-bay/CAMERAS.md) · [清晨和比赛夜](suyu-bay/MORNING.md) · [全部文件名](catalog/files.csv)
 
-v1.0.0 共 35 个独立 ZIP，总计 10.57 GB。点击编号下载对应包。每包附中文使用说明、许可与来源，任选一包即可开始。DG 代表东关街项目，含星海湾延伸场景，SY 代表梭鱼湾项目。大小按 1 MB = 1,000,000 字节换算。
+全库 **55 个独立 ZIP，合计 15.16 GB**。本次 [v1.1.0 · 潮门](https://github.com/tsktfn/dalian-open-assets/releases/tag/v1.1.0) 新增 20 包，约 4.59 GB。东关街 DG 和梭鱼湾 SY 的 35 包仍从 [v1.0.0](https://github.com/tsktfn/dalian-open-assets/releases/tag/v1.0.0) 下载。每包附中文用法、许可和署名。大小按十进制计算。
 
-## 单件模型
+## 潮门 · TG01 至 TG20
+
+[按图挑选](tide-gate/README.md)　·　[地标坐标](tide-gate/CITY.md)　·　[摄影与叠层](tide-gate/SCENES.md)　·　[全景机位](tide-gate/PANORAMAS.md)
+
+| 下载 ZIP | 素材 | 内容 |
+|:---|:---|:---|
+| [TG01 · 275.6 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG01-liaoning.zip) | 辽宁舰外观 | 空甲板、舰岛、舰艏涂装与 12 张分区贴图，含 Blender 和 GLB |
+| [TG02 · 307.9 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG02-j35.zip) | 歼-35 · 主机与动作 | 展翼和收轮动画，另附折翼、空中两个静态 GLB 与 27 张贴图 |
+| [TG03 · 129.7 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG03-parked.zip) | 歼-35 · 折翼驻机 | 专用舱盖和灯光，含停放版 GLB 与远景简模 |
+| [TG04 · 16.5 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG04-yard.zip) | 大连湾造船厂 | 两座船坞、货船、厂房与吊机，共用影片中的局部水线 |
+| [TG05 · 5.4 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG05-gantry.zip) | 红色龙门吊 | 独立吊机，原点靠近轨道跨中，可沿码头重复布置 |
+| [TG06 · 3.5 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG06-crane.zip) | 门座起重机 | 底座、吊臂与索具，可单独调整朝向 |
+| [TG07 · 3.6 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG07-tractor.zip) | 甲板牵引车 | 以轮胎接地面定位，方便在机坪与甲板摆放 |
+| [TG08 · 2.6 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG08-hose.zip) | 甲板胶管车 | 盘管、支架与小轮，适合舰岛和甲板近景 |
+| [TG09 · 424.1 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG09-coast.zip) | 大连南部海岸 | 城市远景、海岸线、山林、地标及可读底图，附 4 个地标基点 |
+| [TG10 · 8.1 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG10-hatch.zip) | 潮门 · 展厅入口 | 手轮与门扇动画，含关闭、敞开、运动三种 GLB |
+| [TG11 · 215.1 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG11-landmarks.zip) | 海岸拼装 · 九个图层 | 9 个独立 GLB、Blender 拼装工程、位置表和可选装配脚本 |
+| [TG12 · 464.9 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG12-deck.zip) | 船厂入场与甲板起飞 | 两套动画场景，含辽宁舰、船厂、驻机群与歼-35 跟拍 |
+| [TG13 · 244.9 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG13-gallery.zip) | 门内的大连 | 电车和字墙、倒悬双桥、海上球场、回到甲板的第二扇门 |
+| [TG14 · 291.8 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG14-aerial.zip) | 穿云与城市航拍 | 体积云前景、海岸飞行和城市收尾，保留原片摄影机 |
+| [TG15 · 101.8 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG15-stills.zip) | 海报、剧照与材质细节 | 2 张 5K 海报、11 张 4K 定帧、材质近照与同机位对照 |
+| [TG16 · 142.1 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG16-panoramas.zip) | 大连湾到星海湾 · 8K 环视 | 22 幅等距柱状全景，附机位表与初始视角参数 |
+| [TG17 · 328.1 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG17-sound.zip) | 《门，向海而开》配乐与分轨 | 8 条分轨、立体声、5.1、音乐与音效、组曲和 MIDI |
+| [TG18 · 270.2 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG18-title.zip) | 潮门题字与淡入淡出 | 含透明通道的 4K PNG 序列，附章节和 16 段时间表 |
+| [TG19 · 380.3 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG19-film.zip) | 《潮门》高清版 | 112 秒完整短片，1920 × 864，H.264，含 8 个中文章节 |
+| [TG20 · 969.0 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG20-uhd.zip) | 《潮门》4K 10 位版 | 3840 × 1728，HEVC Main 10，24 fps，含原声与 8 个章节 |
+
+## 东关街与梭鱼湾
+
+### 单件模型
 
 | 下载 ZIP | 素材 | 包内内容 |
 |:---|:---|:---|
@@ -17,7 +46,7 @@ v1.0.0 共 35 个独立 ZIP，总计 10.57 GB。点击编号下载对应包。�
 | [SY18 · 16.6 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY18-boat.zip) | 海湾工作船 | 静态集合 · 55 个网格，26 种材质 |
 | [SY19 · 12.2 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY19-tape.zip) | 磁带与卷轴 | 静态集合 · 112 个网格，19 种材质 |
 
-## 三维场景与剪辑
+### 三维场景与剪辑
 
 | 下载 ZIP | 素材 | 包内内容 |
 |:---|:---|:---|
@@ -31,7 +60,7 @@ v1.0.0 共 35 个独立 ZIP，总计 10.57 GB。点击编号下载对应包。�
 | [SY04 · 704.4 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY04-seafront.zip) | 海湾与幕墙 | 两处外景 · 从海上看全景，走近看蓝色膜墙 |
 | [SY15 · 1.48 GB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY15-edit.zip) | 第62620人 · 便携剪辑台 | 7 场景、无字代理视频、6 条分轨和可编辑字幕 |
 
-## 图片、底片与环视
+### 图片、底片与环视
 
 | 下载 ZIP | 素材 | 包内内容 |
 |:---|:---|:---|
@@ -42,7 +71,7 @@ v1.0.0 共 35 个独立 ZIP，总计 10.57 GB。点击编号下载对应包。�
 | [SY07 · 254.3 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY07-press.zip) | 比赛夜、海报与海岸 | 8 张剧照、2 张海岸外景、海报、无字底图与透明片名 |
 | [SY08 · 502.3 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY08-negatives.zip) | 场馆与道具底片 | 16 张 OpenEXR 线性底片、4 张晨景高位深 PNG |
 
-## 声音、字幕与拍摄记录
+### 声音、字幕与拍摄记录
 
 | 下载 ZIP | 素材 | 包内内容 |
 |:---|:---|:---|
@@ -51,7 +80,7 @@ v1.0.0 共 35 个独立 ZIP，总计 10.57 GB。点击编号下载对应包。�
 | [SY10 · 82.9 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY10-cameras.zip) | 百个机位与拍摄记录 | 100 张机位图、逐帧位姿、分镜制作过程、机位对照 |
 | [SY11 · 42.6 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY11-graphics.zip) | 场内图形、字幕与道具 | 旗帜、屏幕、票根、透明字版、手机界面和中英字幕 |
 
-## 短片与片段
+### 短片与片段
 
 | 下载 ZIP | 素材 | 包内内容 |
 |:---|:---|:---|
@@ -62,7 +91,7 @@ v1.0.0 共 35 个独立 ZIP，总计 10.57 GB。点击编号下载对应包。�
 | [SY14 · 317.1 MB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY14-film.zip) | 第62620人 · 正片 | 87.5 秒 HD 影片与中英字幕 · 1920 × 864，24 fps |
 | [SY16 · 1.01 GB](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.0.0/SY16-uhd.zip) | 第62620人 · 4K | 3840 × 1728 · 24 fps，HEVC，含中英字幕 |
 
-## 制作源包
+### 制作源包
 
 | 下载 ZIP | 素材 | 包内内容 |
 |:---|:---|:---|

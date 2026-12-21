@@ -12,6 +12,15 @@ tsktfn 有权许可的原创部分以 CC BY 4.0 发布，允许分享、修改�
 
 平台不便放长文本时，可以在片尾或介绍页提供上述信息。第三方素材按原许可使用。请勿暗示作者、场馆或赛事为你的作品背书。
 
+## 潮门
+
+- [制作与素材表](tide-gate/sources/CREDITS.md)记录外观创作、地标改编、环境光和声音来源。辽宁舰外观、歼-35、船厂与展厅用于虚构短片。银幕上的陈设、动作、标识、数量与布置经过艺术调整，未复原舰内结构。参考照片与系统字体未打包。
+- 电车、字墙、主桥、球场与工作船等改编自本库 v1.0.0。保留原作署名，调整了尺度、材质、布光、机位和动作。天空与部分 PBR 材质来自 Poly Haven 的 CC0 资产。题字使用 Noto Serif CJK SC Medium，见 [OFL 1.1](tide-gate/sources/OFL.txt)。
+- 城市底图 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，相关数据库及其衍生数据库沿用 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)。经 [Geofabrik](https://download.geofabrik.de/asia/china/liaoning.html) 取得数据，筛选投影后估高、调整岸线并补景。地形来自 USGS SRTM，经 [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) 提供。[地理说明](tide-gate/CITY.md)与 [TG09 的可机读底图](https://github.com/tsktfn/dalian-open-assets/releases/download/v1.1.0/TG09-coast.zip)可一并下载。
+- 配乐《门，向海而开》使用 VCSL 和 VSCO 2 CE 的 CC0 音色。[乐器](tide-gate/sources/instruments.json)、[打击乐](tide-gate/sources/steel.json)、[环境与拟音](tide-gate/sources/foley.json)记录音源、授权和摘要。部分录音取自异地。
+
+> 《大连开放素材库 · 潮门》TG11 海岸拼装，© 2026 tsktfn，https://github.com/tsktfn/dalian-open-assets ，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ，已更换机位与材质。城市底图 © OpenStreetMap contributors，https://www.openstreetmap.org/copyright ，ODbL 1.0。地形 USGS SRTM via Terrain Tiles。
+
 ## 东关街
 
 - [车体资料](dongguan/sources/TRAM.md)与[砖巷和橱窗资料](dongguan/sources/SOURCES.md)说明了参考来源与改动。照片用于观察，未打包研究图片。街道与海边的衔接属于创作。[星海湾大桥参考](https://civil.dlut.edu.cn/info/1002/1366.htm)。
@@ -27,6 +36,6 @@ tsktfn 有权许可的原创部分以 CC BY 4.0 发布，允许分享、修改�
 
 ## 整理范围
 
-选用正式交付版本和可单独复用的场景，按用途拆分。单件模型从工程取样并移至原点附近，单件模型的预览图以零件分色显示。剪辑版改用代理视频。小图和 MP3 仅供快速浏览。原制作笔记可能提到未纳入本版的其他文件。请以[下载表](DOWNLOADS.md)和[包内路径](catalog/files.csv)为准。
+选用正式交付版本和可单独复用的场景，按用途拆分。东关街和梭鱼湾的单体预览按零件分色。《潮门》使用原生模型渲染预览，原点与文件朝向见各包说明。剪辑版改用代理视频。小图和 MP3 仅供快速浏览。原制作笔记可能提到未纳入本版的其他文件。请以[下载表](DOWNLOADS.md)和[包内路径](catalog/files.csv)为准。
 
 未收录重复剪辑与转码、历史构建副本、超大 ProRes 母版和中间画面卷、逐帧缓存、工作日志、研究用照片以及无法确认可再分发的第三方工具。请勿用本库代替实地测量、导航或赛事记录。

@@ -1,0 +1,79 @@
+{
+  "name": "Dalian / local stage coordinate system",
+  "crs": "+proj=aeqd +lat_0=38.876 +lon_0=121.585 +datum=WGS84 +units=m +no_defs",
+  "datum": "WGS84",
+  "lon0": 121.585,
+  "lat0": 38.876,
+  "units": "m",
+  "up": "Local Z=0 approximates the water surface. Heights are scenic.",
+  "native": [
+    "east",
+    "north",
+    "up"
+  ],
+  "glTF": [
+    "east",
+    "up",
+    "-north"
+  ],
+  "axis": "Source yaw in degrees counterclockwise about native +Z. Mesh positions in the supplied GLB are already resolved.",
+  "suggested_editor_frame_cm": [
+    "100*north",
+    "100*east",
+    "100*up"
+  ],
+  "orientation_note": "Check the origin and the north vector. Avoid a second basis rotation by the importer.",
+  "records": [
+    {
+      "code": "BRG",
+      "name": "星海湾大桥主跨",
+      "east_m": -579.3477,
+      "north_m": -1028.2441,
+      "up_m": 0.0,
+      "yaw_z_deg": -8.949066,
+      "lon_wgs84": 121.57832462,
+      "lat_wgs84": 38.86673744,
+      "display_only": true,
+      "note": "主跨中心在水面上的投影。替换主跨时对齐两岸引桥接头。"
+    },
+    {
+      "code": "SQ",
+      "name": "星海广场",
+      "east_m": -172.0,
+      "north_m": 580.0,
+      "up_m": 0.0,
+      "yaw_z_deg": -8.995437,
+      "lon_wgs84": 121.58301777,
+      "lat_wgs84": 38.88122459,
+      "display_only": true,
+      "note": "铺装中心，角度对应椭圆短轴。"
+    },
+    {
+      "code": "CASTLE",
+      "name": "城堡酒店",
+      "east_m": 439.0,
+      "north_m": 174.0,
+      "up_m": 44.0,
+      "yaw_z_deg": -22.001579,
+      "lon_wgs84": 121.59005903,
+      "lat_wgs84": 38.87756727,
+      "display_only": true,
+      "note": "台地与塔群的基点。远景体量。"
+    },
+    {
+      "code": "SY17",
+      "name": "梭鱼湾足球场",
+      "east_m": 3033.0,
+      "north_m": 8386.0,
+      "up_m": 2.67,
+      "yaw_z_deg": -15.240677,
+      "lon_wgs84": 121.61998855,
+      "lat_wgs84": 38.95153489,
+      "display_only": true,
+      "note": "球场中心，SY17 的本地原点已投放在这里。"
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "copyright": "https://www.openstreetmap.org/copyright",
+  "licence": "https://opendatacommons.org/licenses/odbl/1-0/"
+}
